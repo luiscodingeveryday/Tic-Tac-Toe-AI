@@ -1,0 +1,32 @@
+# VSCode settings folder
+.vscode/
+
+# Build folders 
+bin/
+out/
+build/
+
+# Compiled object files
+*.o
+*.obj
+
+# Compiled static libraries
+*.lib
+*.a
+
+# Compiled dynamic libraries
+*.dll
+*.so
+*.dylib
+
+# Executables
+tictactoe
+tictactoe.exe
+
+# Debug files
+*.dSYM/
+
+# Backup files
+*~
+*.swp
+*.tmp
